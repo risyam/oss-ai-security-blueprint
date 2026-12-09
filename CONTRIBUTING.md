@@ -13,7 +13,7 @@ We welcome contributions of all types:
 ## Development Setup
 
 1. **Prerequisites:** 
-   - Python 3.9+
+   - Python 3.10+
    - Docker and Docker Compose
    - `pip`
 
@@ -36,9 +36,11 @@ We welcome contributions of all types:
    pytest tests/ -v
    ```
 
+   CI runs these tests (Python 3.10 and 3.12) on every pull request, and also checks that every lab `requirements.lock.txt` resolves.
+
 ## Pull Request Process
 
-1. Fork the repo and create your branch from `main`.
+1. Fork the repo and create your branch from `master`.
 2. Ensure your code follows the style guidelines (we recommend using standard formatters like `black` or `ruff`).
 3. If you add new functionality to `secure-lib`, please include tests.
 4. Ensure all existing tests pass.
@@ -51,5 +53,3 @@ When adding a new lab, please adhere to the following structure:
 - **Vulnerable-Version:** This should demonstrate the vulnerability clearly and realistically, without any defenses.
 - **Secured-Version:** This should implement defenses leveraging the `secure-lib` components whenever possible to mitigate the vulnerability demonstrated in the vulnerable version.
 - **README.md:** Each lab needs a comprehensive README outlining the threat, the attack scenarios, how to run the lab (Docker), and a detailed explanation of the differences between the vulnerable and secured versions.
-
-By participating in this project, you agree to abide by our Code of Conduct (if applicable).

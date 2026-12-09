@@ -1,11 +1,21 @@
 # Security Policy
 
+## Scope
+
+This is an educational security blueprint, so some vulnerabilities are intentional and exist for demonstration purposes (anything inside a `Vulnerable-Version` folder).
+
+Please report unintended vulnerabilities in:
+
+- the `Secured-Version` apps
+- `secure-lib`
+- the lab infrastructure (Dockerfiles, Compose files, CI)
+
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within this project, please do not disclose it publicly.
-Since this is an educational security blueprint, some vulnerabilities are intentional for demonstration purposes (e.g. inside `Vulnerable-Version` folders). 
+Please do **not** open a public issue or pull request for a security problem.
 
-However, if you find unintended vulnerabilities in the `Secured-Version` apps, the `secure-lib`, or the infrastructure code, please report them.
+Report it privately through GitHub's private vulnerability reporting:
+[Report a vulnerability](https://github.com/risyam/oss-ai-security-blueprint/security/advisories/new)
+(also reachable from the repository's **Security** tab → **Report a vulnerability**).
 
-### To Report:
-Please open an issue in the repository privately (if the platform supports it) or email the maintainers.
+Please include the affected path, steps to reproduce, and the impact you observed.
