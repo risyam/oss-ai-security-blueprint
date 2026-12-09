@@ -266,7 +266,6 @@ class TestTokenLimitEnforcer:
 from secure_lib.privacy.tenant_scope_enforcer import TenantScopeEnforcer
 from secure_lib.privacy.field_access_policy import FieldAccessPolicy
 from secure_lib.privacy.pii_redactor import PIIRedactor
-from secure_lib.privacy.data_minimizer import DataMinimizer
 from secure_lib.supply_chain.artifact_integrity_verifier import ArtifactIntegrityVerifier
 from secure_lib.supply_chain.model_provenance_registry import ModelProvenanceRegistry
 from secure_lib.supply_chain.dependency_policy_enforcer import DependencyPolicyEnforcer
