@@ -27,13 +27,28 @@ updates:
       interval: "weekly"
     open-pull-requests-limit: 5
     groups:
-      python-lab-runtime:
-        patterns:
-          - "streamlit"
-          - "langchain*"
-          - "ollama"
-          - "requests"
-          - "urllib3"
-          - "pypdf"
-          - "pillow"
-          - "gitpython"
+      # Security updates ignore groups unless a group opts in with
+      # `applies-to: security-updates`; without this, every advisory opens
+      # its own PR per package per lab directory.
+      lab-python-security:
+        applies-to: security-updates
+        patterns: ["*"]
+      # The lockfiles pin transitive packages too (tornado, aiohttp, starlette...),
+      # so match everything rather than a hand-maintained list of names.
+      lab-python-minor-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    ignore:
+      # LangChain 1.x is a breaking release, and langchain / langchain-community
+      # 0.3.x require langchain-core < 1.0. Upgrade the whole family together by hand.
+      - dependency-name: "langchain*"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      github-actions:
+        patterns: ["*"]
