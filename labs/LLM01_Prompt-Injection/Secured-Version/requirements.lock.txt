@@ -1,7 +1,7 @@
-# Generated from requirements.in for reproducible builds.
-# Recommended update flow:
+# Pinned dependency set for reproducible builds (no hashes).
+# To regenerate from requirements.in (Python 3.12):
 #   pip install pip-tools
-#   pip-compile --generate-hashes --output-file requirements.lock.txt requirements.in
+#   pip-compile --output-file requirements.lock.txt requirements.in
 aiohappyeyeballs==2.6.1
 aiohttp==3.13.3
 aiosignal==1.4.0
